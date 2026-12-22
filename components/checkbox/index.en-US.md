@@ -81,6 +81,7 @@ interface Option {
 | ------------- | ------------------------------------ | ------- |
 | blur()        | Remove focus                         |         |
 | focus()       | Get focus                            |         |
+| input         | Returns the native input element of the Checkbox |  |
 | nativeElement | Returns the DOM node of the Checkbox | 5.17.3  |
 
 ## Semantic DOM

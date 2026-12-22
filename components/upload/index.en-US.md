@@ -84,6 +84,12 @@ Common props ref：[Common props](/docs/react/common-props)
 | onPreview | A callback function, will be executed when the file link or preview icon is clicked | function(file) | - |  | × |
 | onRemove | A callback function, will be executed when removing file button is clicked, remove event will be prevented when the return value is false or a Promise which resolve(false) or reject | function(file): boolean \| Promise | - |  | × |
 
+### Methods
+
+| Name | Description | Version |
+| --- | --- | --- |
+| nativeElement | Returns the DOM node of the Upload | 5.17.0 |
+
 ## Interface
 
 ### RcFile

@@ -82,6 +82,7 @@ interface Option {
 | ------------- | ------------------------- | ------ |
 | blur()        | 移除焦点                  |        |
 | focus()       | 获取焦点                  |        |
+| input         | 返回 Checkbox 的原生 input 元素 |  |
 | nativeElement | 返回 Checkbox 的 DOM 节点 | 5.17.3 |
 
 ## Semantic DOM

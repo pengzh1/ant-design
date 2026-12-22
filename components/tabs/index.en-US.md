@@ -103,6 +103,12 @@ More option at [@rc-component/tabs](https://github.com/react-component/tabs#tabs
 | [DropdownProps](/components/dropdown#api) | Support other Dropdown props |  |  |  |
 | ~~onVisibleChange~~ | Called when the dropdown open state changes, use `onOpenChange` instead | (open: boolean) => void | - |  |
 
+### Methods
+
+| Name | Description | Version |
+| --- | --- | --- |
+| nativeElement | Returns the DOM node of the Tabs | 5.27.0 |
+
 ## Semantic DOM
 
 <code src="./demo/_semantic.tsx" simplify="true"></code>
