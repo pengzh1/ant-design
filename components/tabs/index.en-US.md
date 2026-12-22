@@ -105,9 +105,9 @@ More option at [@rc-component/tabs](https://github.com/react-component/tabs#tabs
 
 ### Methods
 
-| Name | Description | Version |
-| --- | --- | --- |
-| nativeElement | Returns the DOM node of the Tabs | 5.27.0 |
+| Name          | Description                      | Version |
+| ------------- | -------------------------------- | ------- |
+| nativeElement | Returns the DOM node of the Tabs | 5.27.0  |
 
 ## Semantic DOM
 

@@ -86,9 +86,9 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ### Methods
 
-| Name | Description | Version |
-| --- | --- | --- |
-| nativeElement | Returns the DOM node of the Upload | 5.17.0 |
+| Name          | Description                        | Version |
+| ------------- | ---------------------------------- | ------- |
+| nativeElement | Returns the DOM node of the Upload | 5.17.0  |
 
 ## Interface
 

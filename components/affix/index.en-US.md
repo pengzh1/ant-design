@@ -48,9 +48,9 @@ Common props ref：[Common props](/docs/react/common-props)
 
 ### Methods
 
-| Name | Description | Version |
-| --- | --- | --- |
-| updatePosition() | Recalculate the position of Affix manually |  |
+| Name             | Description                                | Version |
+| ---------------- | ------------------------------------------ | ------- |
+| updatePosition() | Recalculate the position of Affix manually |         |
 
 ## FAQ
 
